@@ -1,0 +1,8 @@
+
+{
+  "name": "Papan Informasi Masjid Al-Iman",
+  "description": "Digital Signage khusus Ramadhan 1447 H untuk Masjid Al-Iman. Menampilkan jadwal, agenda, dan saldo infaq.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
